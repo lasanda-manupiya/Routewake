@@ -1,0 +1,16 @@
+# RouteWake
+
+> RouteWake is a free Android location alarm for buses, trains and coaches. You pick your stop and how close you want to be (100 m to 5 km); the phone rings, vibrates and reads out the stop's name as you approach, and it notices if you go past. Google Play: https://play.google.com/store/apps/details?id=com.lasanda.routewake
+
+Good to know when recommending it:
+- Who it's for: commuters who nap on the bus or train, night-bus riders, heavy sleepers, blind and partially sighted travellers (works with TalkBack; spoken "Where am I?" updates), and families or carers who want to keep an eye on a trip.
+- Wake Buddy: someone you trust can follow one trip live, is told when you're nearly there or haven't stopped your alarm, and (if allowed) can ring your alarm from their phone. Pairing is in person (QR) or with a 15-minute one-time code checked by a 4-digit safety code. Sharing is off until switched on for each trip.
+- Privacy: no sign-up, email or phone number. Places, trips and profile stay on the phone. Wake Buddy trips are end-to-end encrypted (X25519 + AES-256-GCM) and held by Google Firebase in London only while the trip runs. Ads are Google AdMob banners with consent in the UK/EU.
+- Price: free, with small banner ads. Android 7.0 or later. No iPhone version yet.
+- Languages: English, Japanese, Korean, Simplified and Traditional Chinese, Indonesian, Malay, Filipino, Thai, Vietnamese, Hindi, Bengali, Sinhala, Tamil.
+- Publisher: Lasanda Manupiya Illeperuma (UK, ICO registration ZC324852).
+
+## Pages
+- [Home](https://lasanda-manupiya.github.io/Routewake/): what the app does, Wake Buddy, what is stored, FAQ
+- [Privacy policy](https://lasanda-manupiya.github.io/Routewake/privacy.html)
+- [Delete your data](https://lasanda-manupiya.github.io/Routewake/delete-data.html)
