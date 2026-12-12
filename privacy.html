@@ -13,7 +13,7 @@
 <body><main>
 <div class="top"><a class="brand" href="./"><img src="img/icon.svg" alt="" width="40" height="40">RouteWake</a><nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="delete-data.html">Delete your data</a></nav></div>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated 9 December 2026 · applies to all versions of RouteWake for Android (Wake Buddy trip sharing, formerly Trusted contacts, is available from version 24)</p>
+<p class="muted">Last updated 12 December 2026 · applies to RouteWake for Android (Wake Buddy trip sharing, formerly Trusted contacts, is available from version 24) and RouteWake for iPhone. Where the two differ, it says so below.</p>
 
 <div class="card">
 <h2 style="margin-top:0">In short</h2>
@@ -39,7 +39,7 @@
 <tr><td>Profile: first name, birthday, gender (optional), photo (optional)</td><td>To greet you and show birthday wishes. If you use Wake Buddy, your first name is also sent, end-to-end encrypted, to the people you pair with (see below)</td></tr>
 <tr><td>Settings (sounds, language, alarm options)</td><td>To remember your choices</td></tr>
 </table></div>
-<p>Uninstalling the app deletes all of it. Android may include your settings in your own Google backup; trip-sharing keys and sign-in data are excluded from backups.</p>
+<p>Uninstalling the app deletes all of it. Android may include your settings in your own Google backup, and iPhone may include your settings, places, history and profile photo in your own iCloud or computer backup. Trip-sharing keys and sign-in data are excluded from backups on both (on iPhone they are kept in the Keychain on that device only).</p>
 
 <h2>Wake Buddy (trip sharing)</h2>
 <p>Optional. Nothing below happens unless you set it up and switch it on for a trip.</p>
@@ -48,7 +48,7 @@
   <li><strong>What is sent:</strong> while a trip is shared, your location, destination, distance, arrival estimate, battery level and trip events go only to the contacts you chose. A notification shows the whole time, with a <em>Stop sharing</em> button.</li>
   <li><strong>End-to-end encrypted:</strong> the data is encrypted on your phone (AES-256-GCM, with keys agreed between the two phones using X25519). Neither we nor our service provider can read it. Encryption keys and the names you give your contacts never leave your phone.</li>
   <li><strong>Your first name:</strong> when you pair, your profile's first name is sent to the other person, end-to-end encrypted, so their phone can show who you are. Only they can read it.</li>
-  <li><strong>What our service provider holds:</strong> an anonymous ID (no email or phone number), your first name in encrypted form only, a notification token, which anonymous IDs are paired and what each may do, and the encrypted trip data while the trip runs.</li>
+  <li><strong>What our service provider holds:</strong> an anonymous ID (no email or phone number), your first name in encrypted form only, a notification token (Android only: the iPhone app does not use one), which anonymous IDs are paired and what each may do, and the encrypted trip data while the trip runs.</li>
   <li><strong>Where:</strong> Google Firebase (Google Cloud), as our processor under Google's data processing terms, with the database in London (UK).</li>
   <li><strong>How long:</strong> trip data is deleted when the trip ends. If your phone switches off or the app is closed by the system before that, it is deleted the next time you open RouteWake. Pairings last until either person removes the other, or until you tap <em>Delete my sharing data</em>. Uninstalling the app does not delete your sharing ID or pairings by itself: delete them in the app first, or <a href="delete-data.html">ask us</a>.</li>
   <li><strong>Children:</strong> sharing starts off on every trip and a notification shows whenever a trip is shared. Under-13s should only use it when a parent or carer sets it up.</li>
@@ -63,11 +63,21 @@
 <tr><td>Google Firebase</td><td>Only if you use trip sharing: see above.</td></tr>
 </table></div>
 
+<h2>On iPhone</h2>
+<p>The iPhone app works the same way, with Apple's services in place of some Android ones:</p>
+<ul>
+  <li><strong>Apple Maps (MapKit)</strong> instead of OpenStreetMap tiles and Android's geocoder. Apple receives requests for the map areas you look at, the words you search for and the points you pick, with your IP address, to show the map and find places. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> applies.</li>
+  <li><strong>Google AdMob, non-personalised ads only.</strong> RouteWake for iPhone does not ask to track you and never reads your advertising identifier (IDFA). Every ad request asks Google for non-personalised ads, chosen from the app and general location (from your IP address), not from a profile of you. Google receives your IP address, device and app information and ad interactions. There is a banner on Home and at most one full-screen ad shortly after a finished trip, never during tracking or an alarm. In the UK and EU you are asked for consent first and can change it in <em>Settings → Ad privacy options</em>.</li>
+  <li><strong>Apple App Attest</strong> (only if you use Wake Buddy) confirms to our server that requests come from the genuine RouteWake app, as Google Play Integrity does on Android. It sends no personal data about you.</li>
+  <li><strong>Alarms and spoken announcements</strong> use iOS's own alarm, notification and speech features on your phone. Nothing is sent to us.</li>
+  <li><strong>Location "Always" permission</strong> lets the alarm ring with the screen locked. RouteWake uses your location only while an alarm or a shared trip is running, and sets a geofence (an area around your stop that iOS watches) so the alarm still rings if iOS pauses the app.</li>
+</ul>
+
 <h2>Legal basis (UK GDPR)</h2>
 <ul>
   <li>On-device features: needed to provide the app you asked for; nothing leaves your phone.</li>
   <li>Trip sharing: your consent, given per contact and per trip, which you can withdraw at any time.</li>
-  <li>Advertising: your consent where the law requires it (UK/EU), otherwise our legitimate interest in keeping the app free.</li>
+  <li>Advertising: your consent where the law requires it (UK/EU), otherwise our legitimate interest in keeping the app free. On iPhone ads are never personalised.</li>
 </ul>
 
 <h2>Your rights</h2>
