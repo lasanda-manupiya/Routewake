@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lasanda-manupiya.github.io/Routewake/sitemap.xml
+Sitemap: https://routewake.lasandamanupiya.co.uk/sitemap.xml
