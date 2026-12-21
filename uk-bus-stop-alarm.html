@@ -25,21 +25,64 @@
       "@id": "https://lasanda-manupiya.github.io/Routewake/uk-bus-stop-alarm.html",
       "name": "A UK bus stop alarm that counts your stops",
       "dateModified": "2026-12-17",
-      "about": { "@id": "https://lasanda-manupiya.github.io/Routewake/#app" },
-      "isPartOf": { "@type": "WebSite", "name": "RouteWake", "url": "https://lasanda-manupiya.github.io/Routewake/" }
+      "about": {
+        "@id": "https://lasanda-manupiya.github.io/Routewake/#app"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "RouteWake",
+        "url": "https://lasanda-manupiya.github.io/Routewake/"
+      }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is there an app that tells me how many stops are left on a UK bus?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. RouteWake (free, Android) works out which bus line you're on from the stops you pass, then shows how many stops are left to yours, for example '3 stops to go'. It can read each stop aloud and wake you one stop before yours. Bus stop counting covers England; trains and trams work across Great Britain." } },
-        { "@type": "Question", "name": "Is there an alarm that wakes me before my stop on a London bus?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. RouteWake rings before your stop on any London bus, including night buses, counts the stops left, and shows a live arrival time for your stop from Transport for London once it knows your line." } },
-        { "@type": "Question", "name": "Does it work without mobile signal?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The alarm uses GPS, and the stop data for the areas you use is stored on your phone, so stop search and counting keep working without signal. GPS usually drops out underground, so add a backup time alarm on the Underground." } },
-        { "@type": "Question", "name": "Where does the stop data come from?",
-          "acceptedAnswer": { "@type": "Answer", "text": "From open data: NaPTAN for stop locations, the Bus Open Data Service for the order of stops on bus routes in England, and OpenStreetMap for train, tram and other rail routes. It is refreshed regularly." } }
+        {
+          "@type": "Question",
+          "name": "Is there an app that tells me how many stops are left on a UK bus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. RouteWake (free, Android) works out which bus line you're on from the stops you pass, then shows how many stops are left to yours, for example '3 stops to go'. It can read each stop aloud and wake you one stop before yours. Bus stop counting covers England; trains and trams work across Great Britain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an alarm that wakes me before my stop on a London bus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. RouteWake rings before your stop on any London bus, including night buses, counts the stops left, and shows a live arrival time for your stop from Transport for London once it knows your line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work without mobile signal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The alarm uses GPS, and the stop data for the areas you use is stored on your phone, so stop search and counting keep working without signal. GPS usually drops out underground, so add a backup time alarm on the Underground."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does the stop data come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From open data: NaPTAN for stop locations, the Bus Open Data Service for the order of stops on bus routes in England, and OpenStreetMap for train, tram and other rail routes. It is refreshed regularly."
+          }
+        }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "How RouteWake works: pick your stop, count the stops, wake up in time",
+      "description": "A 17-second look at RouteWake on Android: pick your bus and tap your stop, Wake Buddy lets family follow the trip, it counts the stops with live London bus times, sets a backup alarm when there is no signal underground, and wakes you before your stop.",
+      "thumbnailUrl": "https://lasanda-manupiya.github.io/Routewake/video/routewake-how-it-works.jpg",
+      "contentUrl": "https://lasanda-manupiya.github.io/Routewake/video/routewake-how-it-works.mp4",
+      "uploadDate": "2026-12-20",
+      "duration": "PT17S",
+      "inLanguage": "en-GB",
+      "about": {
+        "@id": "https://lasanda-manupiya.github.io/Routewake/#app"
+      }
     }
   ]
 }
@@ -59,6 +102,8 @@
   <li><strong>Watch the countdown, or don't.</strong> "3 stops to go" shows on the screen and in the notification. Turn on <em>Announce stops</em> and it reads them out: "Now passing Kings Road. 3 stops to go."</li>
   <li><strong>Wake up in time.</strong> Choose to be woken one stop before yours, or at a distance you set (100 m to 5 km). If you sleep through it, the alarm gets louder. If you miss your stop anyway, RouteWake tells you where to get off and how to get back.</li>
 </ol>
+
+<figure class="video"><video controls playsinline preload="none" poster="video/routewake-how-it-works.jpg" width="270" height="480" aria-describedby="routewake-how-it-works-cap"><source src="video/routewake-how-it-works.mp4" type="video/mp4"></video><figcaption id="routewake-how-it-works-cap">17 seconds, real app screens. Pick your bus and tap your stop; family can follow the trip; it counts your stops with live London bus times; a backup alarm covers no signal underground; and it wakes you before your stop.</figcaption></figure>
 
 <div class="shots"><img src="img/stops.jpg" alt="A London bus trip showing 3 stops to go, the next stop and a live arrival time" width="216" height="384"><img src="img/ride-3d.jpg" alt="A bus riding along a 3D night map towards Aldwych" width="216" height="384" loading="lazy"></div>
 

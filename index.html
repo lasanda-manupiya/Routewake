@@ -49,8 +49,27 @@
         "https://lasanda-manupiya.github.io/Routewake/img/ride-3d.jpg",
         "https://lasanda-manupiya.github.io/Routewake/img/wake-buddy.jpg"
       ],
-      "inLanguage": ["en", "ja", "ko", "zh-CN", "zh-TW", "id", "ms", "fil", "th", "vi", "hi", "bn", "si", "ta"],
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+      "inLanguage": [
+        "en",
+        "ja",
+        "ko",
+        "zh-CN",
+        "zh-TW",
+        "id",
+        "ms",
+        "fil",
+        "th",
+        "vi",
+        "hi",
+        "bn",
+        "si",
+        "ta"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      },
       "featureList": [
         "Location alarm with a 100 m to 5 km radius",
         "Almost-there heads-up and escalating alarm",
@@ -67,8 +86,12 @@
         "SOS button",
         "14 languages"
       ],
-      "author": { "@id": "https://lasanda-manupiya.github.io/Routewake/#publisher" },
-      "publisher": { "@id": "https://lasanda-manupiya.github.io/Routewake/#publisher" }
+      "author": {
+        "@id": "https://lasanda-manupiya.github.io/Routewake/#publisher"
+      },
+      "publisher": {
+        "@id": "https://lasanda-manupiya.github.io/Routewake/#publisher"
+      }
     },
     {
       "@type": "Person",
@@ -79,23 +102,84 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "How does RouteWake wake me before my stop?",
-          "acceptedAnswer": { "@type": "Answer", "text": "You pick your stop on the map or by search and choose how close you want to be (100 m to 5 km). RouteWake follows your GPS location while the alarm runs and rings, vibrates and reads out your stop's name as you approach. It also notices if you go past your stop." } },
-        { "@type": "Question", "name": "What is Wake Buddy?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Wake Buddy lets someone you trust, like a parent, partner or carer, follow one trip live. They are told when you're nearly there or haven't stopped your alarm, and if you allow it they can make your alarm ring from their phone. You pair in person or with a one-time code, and you switch sharing on for each trip." } },
-        { "@type": "Question", "name": "Is RouteWake private? What data do you store?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No sign-up, email or phone number. Your places, trips and profile stay on your phone. Only if you use Wake Buddy, an anonymous ID and the encrypted trip go through Google Firebase in London; the trip is end-to-end encrypted so only your paired phones can read it, and it is deleted when the trip ends. Your first name is shared, encrypted, with the people you pair with. You can delete everything from the app." } },
-        { "@type": "Question", "name": "Is RouteWake free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. RouteWake is free on Google Play. It is supported by ads: a banner, and at most one full-screen ad every few hours, never while your alarm is ringing." } },
-        { "@type": "Question", "name": "Can RouteWake count the stops to my stop?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, in Great Britain. Pick a real bus stop, station or tram stop and RouteWake works out which line you're on as you travel, then shows how many stops are left ('3 stops to go'), can read each stop aloud, and can wake you one stop before yours. It uses open stop data (NaPTAN, the Bus Open Data Service and OpenStreetMap) downloaded to your phone, so it works without signal. Bus stop counting covers England; in Scotland and Wales RouteWake knows the stops but not yet the bus stop order. Anywhere in the world you can still set an alarm by distance." } },
-        { "@type": "Question", "name": "Does RouteWake work on London buses?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It counts the stops left on your bus and, once it knows your line, shows a live arrival time for your stop from Transport for London. Night buses work the same way, with a dark map and nap mode." } },
-        { "@type": "Question", "name": "Does RouteWake work for blind or partially sighted travellers?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with TalkBack, reads trip updates aloud, and a 'Where am I?' button tells you where you are and how far you have left. Wake Buddy lets a carer keep an eye on the trip." } },
-        { "@type": "Question", "name": "Is there an iPhone version?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Coming soon. RouteWake for iPhone (iOS 17 or later) is in App Store review. Until it is out, RouteWake is available for Android phones on Google Play." } }
+        {
+          "@type": "Question",
+          "name": "How does RouteWake wake me before my stop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You pick your stop on the map or by search and choose how close you want to be (100 m to 5 km). RouteWake follows your GPS location while the alarm runs and rings, vibrates and reads out your stop's name as you approach. It also notices if you go past your stop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Wake Buddy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wake Buddy lets someone you trust, like a parent, partner or carer, follow one trip live. They are told when you're nearly there or haven't stopped your alarm, and if you allow it they can make your alarm ring from their phone. You pair in person or with a one-time code, and you switch sharing on for each trip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is RouteWake private? What data do you store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No sign-up, email or phone number. Your places, trips and profile stay on your phone. Only if you use Wake Buddy, an anonymous ID and the encrypted trip go through Google Firebase in London; the trip is end-to-end encrypted so only your paired phones can read it, and it is deleted when the trip ends. Your first name is shared, encrypted, with the people you pair with. You can delete everything from the app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is RouteWake free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. RouteWake is free on Google Play. It is supported by ads: a banner, and at most one full-screen ad every few hours, never while your alarm is ringing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can RouteWake count the stops to my stop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in Great Britain. Pick a real bus stop, station or tram stop and RouteWake works out which line you're on as you travel, then shows how many stops are left ('3 stops to go'), can read each stop aloud, and can wake you one stop before yours. It uses open stop data (NaPTAN, the Bus Open Data Service and OpenStreetMap) downloaded to your phone, so it works without signal. Bus stop counting covers England; in Scotland and Wales RouteWake knows the stops but not yet the bus stop order. Anywhere in the world you can still set an alarm by distance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does RouteWake work on London buses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It counts the stops left on your bus and, once it knows your line, shows a live arrival time for your stop from Transport for London. Night buses work the same way, with a dark map and nap mode."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does RouteWake work for blind or partially sighted travellers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It works with TalkBack, reads trip updates aloud, and a 'Where am I?' button tells you where you are and how far you have left. Wake Buddy lets a carer keep an eye on the trip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an iPhone version?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Coming soon. RouteWake for iPhone (iOS 17 or later) is in App Store review. Until it is out, RouteWake is available for Android phones on Google Play."
+          }
+        }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "How RouteWake works: pick your stop, count the stops, wake up in time",
+      "description": "A 17-second look at RouteWake on Android: pick your bus and tap your stop, Wake Buddy lets family follow the trip, it counts the stops with live London bus times, sets a backup alarm when there is no signal underground, and wakes you before your stop.",
+      "thumbnailUrl": "https://lasanda-manupiya.github.io/Routewake/video/routewake-how-it-works.jpg",
+      "contentUrl": "https://lasanda-manupiya.github.io/Routewake/video/routewake-how-it-works.mp4",
+      "uploadDate": "2026-12-20",
+      "duration": "PT17S",
+      "inLanguage": "en-GB",
+      "about": {
+        "@id": "https://lasanda-manupiya.github.io/Routewake/#app"
+      }
     }
   ]
 }
@@ -135,6 +219,9 @@
   <div class="card"><h3>2. Put your phone away</h3><p>Tap Set alarm, or Start nap mode at night. A notification shows the whole time; live distance and arrival time are one tap away.</p></div>
   <div class="card"><h3>3. Wake up on time</h3><p>An "almost there" heads-up, then the alarm. Ignore it and it gets louder. Missed your stop? RouteWake notices and rings.</p></div>
 </div>
+
+<h2>See it in 17 seconds</h2>
+<figure class="video"><video controls playsinline preload="none" poster="video/routewake-how-it-works.jpg" width="270" height="480" aria-describedby="routewake-how-it-works-cap"><source src="video/routewake-how-it-works.mp4" type="video/mp4"></video><figcaption id="routewake-how-it-works-cap">17 seconds, real app screens. Pick your bus and tap your stop; family can follow the trip; it counts your stops with live London bus times; a backup alarm covers no signal underground; and it wakes you before your stop.</figcaption></figure>
 
 <section id="stops">
 <h2>Knows your stops, not just the distance</h2>
