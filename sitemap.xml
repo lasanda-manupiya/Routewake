@@ -1,11 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://routewake.lasandamanupiya.co.uk/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://routewake.lasandamanupiya.co.uk/uk-bus-stop-alarm.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://routewake.lasandamanupiya.co.uk/london-night-bus-alarm.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://routewake.lasandamanupiya.co.uk/talking-bus-stop-alarm.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://routewake.lasandamanupiya.co.uk/bus-stop-alarm-apps-compared.html</loc><lastmod>2026-12-21</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://routewake.lasandamanupiya.co.uk/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/countries.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/uk-bus-stop-alarm.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/london-night-bus-alarm.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/talking-bus-stop-alarm.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/bus-stop-alarm-apps-compared.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/de/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/nl/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/ie/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/ch/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/no/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/cz/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/my/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/nz/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/in/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/how-it-works-video.html</loc><lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://routewake.lasandamanupiya.co.uk/video/routewake-how-it-works.jpg</video:thumbnail_loc>
+      <video:title>How RouteWake works: pick your stop, count the stops, wake up in time</video:title>
+      <video:description>A 17-second video of RouteWake on Android: pick your stop, family can follow the trip, it counts the stops, sets a backup alarm with no signal and wakes you before your stop.</video:description>
+      <video:content_loc>https://routewake.lasandamanupiya.co.uk/video/routewake-how-it-works.mp4</video:content_loc>
+      <video:duration>17</video:duration>
+      <video:publication_date>2026-12-20</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/night-bus-video.html</loc><lastmod>2026-12-22</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://routewake.lasandamanupiya.co.uk/video/routewake-night-bus.jpg</video:thumbnail_loc>
+      <video:title>RouteWake on the night bus: never miss your stop</video:title>
+      <video:description>A 10-second video: pick any UK bus stop or station, RouteWake wakes you one stop early, and your family can wake you too with Wake Buddy.</video:description>
+      <video:content_loc>https://routewake.lasandamanupiya.co.uk/video/routewake-night-bus.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-21</video:publication_date>
+    </video:video>
+  </url>
   <url><loc>https://routewake.lasandamanupiya.co.uk/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://routewake.lasandamanupiya.co.uk/delete-data.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://routewake.lasandamanupiya.co.uk/llms.txt</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://routewake.lasandamanupiya.co.uk/llms.txt</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
