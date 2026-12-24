@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect in RouteWake</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Someone wants you to follow their trips live in RouteWake, a free app.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RouteWake">
+<meta property="og:title" content="Follow my trips in RouteWake">
+<meta property="og:description" content="Get the free app and connect to me.">
+<meta property="og:image" content="https://routewake.lasandamanupiya.co.uk/img/og.jpg">
+<link rel="icon" href="../favicon.png" type="image/png">
+<style>
+  :root { color-scheme: light dark; --blue:#1862c8; --ink:#14213d; --muted:#525a68; --card:#fff; --bg:#eef2f8; --line:#ccd5e3; }
+  @media (prefers-color-scheme: dark) { :root { --blue:#7fb2ff; --ink:#eef2f8; --muted:#a8b0bd; --card:#1b2233; --bg:#0f1420; --line:#38435c; } .primary { color:#0f1420 !important; } }
+  * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; font: 18px/1.5 -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; background:var(--bg); color:var(--ink);
+         min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; }
+  main { background:var(--card); border-radius:24px; padding:26px; max-width:440px; width:100%; }
+  .brand { font-weight:800; font-size:20px; } .brand b { color:var(--blue); }
+  h1 { font-size:30px; line-height:1.2; margin:16px 0 6px; overflow-wrap:anywhere; }
+  .sub { color:var(--muted); margin:0 0 18px; }
+  .step { display:flex; gap:12px; align-items:flex-start; margin:20px 0 0; font-weight:700; }
+  .num { flex:none; width:30px; height:30px; border-radius:50%; border:2px solid var(--blue); color:var(--blue); display:grid; place-items:center; font-size:16px; }
+  .btn { display:block; width:100%; text-align:center; text-decoration:none; font:inherit; font-weight:700; border-radius:16px; padding:15px; margin:10px 0 0; cursor:pointer; }
+  .primary { background:var(--blue); color:#fff; border:2px solid var(--blue); }
+  .secondary { background:none; border:2px solid var(--blue); color:var(--blue); }
+  .small { color:var(--muted); font-size:15px; margin:14px 0 0; }
+  :focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Route<b>Wake</b></div>
+  <h1 id="name">Connect in RouteWake</h1>
+  <p class="sub" id="sub"></p>
+  <p id="broken" role="alert" hidden></p>
+  <div id="steps">
+    <div class="step"><span class="num">1</span><span id="get"></span></div>
+    <a class="btn secondary" id="play" href="https://play.google.com/store/apps/details?id=com.lasanda.routewake" rel="noopener noreferrer">Google Play</a>
+    <a class="btn secondary" id="ios" href="https://apps.apple.com/app/id6846519930" rel="noopener noreferrer">App Store</a>
+    <div class="step"><span class="num">2</span><span id="back"></span></div>
+    <a class="btn primary" id="open" href="#"></a>
+    <p class="small" id="iphone"></p>
+    <button class="btn secondary" id="copy" type="button"></button>
+  </div>
+</main>
+<script>
+(function () {
+  // Turn on when the iPhone app is in the App Store (checked 23 Dec 2026: not yet).
+  var IPHONE_APP = false;
+  var TEXTS = {
+ "en": {
+  "sub": "See the trips they share with you, live, in RouteWake. It's a free app.",
+  "get": "Get RouteWake",
+  "back": "Then come back to this page and tap Connect",
+  "iphone": "On an iPhone: copy the code. In RouteWake, open Wake Buddy, then “Be someone's Wake Buddy”, and paste it.",
+  "copy": "Copy the code",
+  "copied": "Copied",
+  "broken": "This link isn't complete. Ask them to send it again.",
+  "connect": "Connect",
+  "title": "Connect in RouteWake",
+  "soon": "RouteWake isn't on iPhone yet. You can still open the map link in their message."
+ },
+ "de": {
+  "sub": "Sieh geteilte Fahrten live in der kostenlosen App RouteWake.",
+  "get": "RouteWake holen",
+  "back": "Komm danach auf diese Seite zurück und tippe auf Verbinden",
+  "iphone": "Auf dem iPhone: Kopiere den Code. Öffne in RouteWake „Wake Buddy“, dann „Wake Buddy für jemanden werden“, und füge ihn ein.",
+  "copy": "Code kopieren",
+  "copied": "Kopiert",
+  "broken": "Dieser Link ist unvollständig. Bitte um einen neuen.",
+  "connect": "Verbinden",
+  "title": "In RouteWake verbinden",
+  "soon": "RouteWake gibt es noch nicht für das iPhone. Den Kartenlink in der Nachricht kannst du trotzdem öffnen."
+ },
+ "fr": {
+  "sub": "Suivez ses trajets en direct dans RouteWake, une appli gratuite.",
+  "get": "Obtenir RouteWake",
+  "back": "Revenez ensuite sur cette page et appuyez sur Suivre",
+  "iphone": "Sur iPhone : copiez le code. Dans RouteWake, ouvrez Wake Buddy, puis « Devenir le Wake Buddy de quelqu’un », et collez-le.",
+  "copy": "Copier le code",
+  "copied": "Copié",
+  "broken": "Ce lien est incomplet. Demandez qu'on vous le renvoie.",
+  "connect": "Suivre",
+  "title": "Suivre dans RouteWake",
+  "soon": "RouteWake n'est pas encore disponible sur iPhone. Vous pouvez quand même ouvrir le lien de la carte dans le message."
+ },
+ "it": {
+  "sub": "Segui i suoi viaggi in diretta su RouteWake, un'app gratuita.",
+  "get": "Scarica RouteWake",
+  "back": "Poi torna su questa pagina e tocca Collegati",
+  "iphone": "Su iPhone: copia il codice. In RouteWake apri Wake Buddy, poi \"Diventa il Wake Buddy di qualcuno\", e incollalo.",
+  "copy": "Copia il codice",
+  "copied": "Copiato",
+  "broken": "Questo link è incompleto. Chiedi di inviartelo di nuovo.",
+  "connect": "Collegati",
+  "title": "Collegati su RouteWake",
+  "soon": "RouteWake non è ancora disponibile su iPhone. Puoi comunque aprire il link della mappa nel messaggio."
+ },
+ "nl": {
+  "sub": "Volg gedeelde ritten live in de gratis app RouteWake.",
+  "get": "RouteWake downloaden",
+  "back": "Kom daarna terug naar deze pagina en tik op Verbinden",
+  "iphone": "Op een iPhone: kopieer de code. Open in RouteWake Wake Buddy, dan \"Word iemands Wake Buddy\", en plak de code.",
+  "copy": "Code kopiëren",
+  "copied": "Gekopieerd",
+  "broken": "Deze link is niet compleet. Vraag om een nieuwe.",
+  "connect": "Verbinden",
+  "title": "Verbinden in RouteWake",
+  "soon": "RouteWake is er nog niet voor iPhone. De kaartlink in het bericht kun je wel openen."
+ },
+ "cs": {
+  "sub": "Sleduj sdílené cesty živě v bezplatné aplikaci RouteWake.",
+  "get": "Získat RouteWake",
+  "back": "Pak se vrať na tuto stránku a klepni na Propojit",
+  "iphone": "Na iPhonu: zkopíruj kód. V RouteWake otevři Wake Buddy, potom „Stát se Wake Buddy“ a vlož ho.",
+  "copy": "Zkopírovat kód",
+  "copied": "Zkopírováno",
+  "broken": "Odkaz není úplný. Požádej o nový.",
+  "connect": "Propojit",
+  "title": "Propojit v RouteWake",
+  "soon": "RouteWake zatím na iPhonu není. Odkaz na mapu ve zprávě ale otevřít můžeš."
+ },
+ "no": {
+  "sub": "Følg turene direkte i gratisappen RouteWake.",
+  "get": "Hent RouteWake",
+  "back": "Kom tilbake til denne siden og trykk på Koble til",
+  "iphone": "På iPhone: kopier koden. Åpne Wake Buddy i RouteWake, så «Bli noens Wake Buddy», og lim den inn.",
+  "copy": "Kopier koden",
+  "copied": "Kopiert",
+  "broken": "Lenken er ikke fullstendig. Be om å få den på nytt.",
+  "connect": "Koble til",
+  "title": "Koble til i RouteWake",
+  "soon": "RouteWake finnes ikke på iPhone ennå. Du kan likevel åpne kartlenken i meldingen."
+ },
+ "id": {
+  "sub": "Lihat perjalanannya secara langsung di RouteWake, aplikasi gratis.",
+  "get": "Dapatkan RouteWake",
+  "back": "Lalu kembali ke halaman ini dan ketuk Hubungkan",
+  "iphone": "Di iPhone: salin kodenya. Di RouteWake, buka Wake Buddy, lalu \"Jadi Wake Buddy seseorang\", dan tempelkan.",
+  "copy": "Salin kode",
+  "copied": "Tersalin",
+  "broken": "Tautan ini tidak lengkap. Minta dikirim ulang.",
+  "connect": "Hubungkan",
+  "title": "Hubungkan di RouteWake",
+  "soon": "RouteWake belum tersedia di iPhone. Kamu tetap bisa membuka tautan peta di pesan."
+ },
+ "ms": {
+  "sub": "Lihat perjalanannya secara langsung dalam RouteWake, aplikasi percuma.",
+  "get": "Dapatkan RouteWake",
+  "back": "Kemudian kembali ke halaman ini dan ketik Berhubung",
+  "iphone": "Pada iPhone: salin kod. Dalam RouteWake, buka Wake Buddy, kemudian \"Jadi Wake Buddy seseorang\", dan tampalkannya.",
+  "copy": "Salin kod",
+  "copied": "Disalin",
+  "broken": "Pautan ini tidak lengkap. Minta supaya dihantar semula.",
+  "connect": "Berhubung",
+  "title": "Berhubung dalam RouteWake",
+  "soon": "RouteWake belum ada untuk iPhone. Anda masih boleh membuka pautan peta dalam mesej."
+ },
+ "fil": {
+  "sub": "Makita nang live ang mga biyahe niya sa RouteWake, isang libreng app.",
+  "get": "Kunin ang RouteWake",
+  "back": "Pagkatapos, bumalik sa page na ito at i-tap ang Kumonekta",
+  "iphone": "Sa iPhone: kopyahin ang code. Sa RouteWake, buksan ang Wake Buddy, tapos \"Maging Wake Buddy ng iba\", at i-paste ito.",
+  "copy": "Kopyahin ang code",
+  "copied": "Nakopya na",
+  "broken": "Hindi kumpleto ang link na ito. Hilinging ipadala ulit.",
+  "connect": "Kumonekta",
+  "title": "Kumonekta sa RouteWake",
+  "soon": "Wala pa ang RouteWake sa iPhone. Mabubuksan mo pa rin ang link ng mapa sa mensahe."
+ },
+ "vi": {
+  "sub": "Xem trực tiếp các chuyến đi của họ trong RouteWake, ứng dụng miễn phí.",
+  "get": "Tải RouteWake",
+  "back": "Sau đó quay lại trang này và chạm Kết nối",
+  "iphone": "Trên iPhone: sao chép mã. Trong RouteWake, mở Wake Buddy, rồi \"Làm Wake Buddy cho ai đó\", và dán mã vào.",
+  "copy": "Sao chép mã",
+  "copied": "Đã sao chép",
+  "broken": "Liên kết này không đầy đủ. Hãy nhờ họ gửi lại.",
+  "connect": "Kết nối",
+  "title": "Kết nối trong RouteWake",
+  "soon": "RouteWake chưa có trên iPhone. Bạn vẫn có thể mở liên kết bản đồ trong tin nhắn."
+ },
+ "hi": {
+  "sub": "मुफ़्त ऐप RouteWake में उनके सफ़र लाइव देखें।",
+  "get": "RouteWake पाएँ",
+  "back": "फिर इस पेज पर वापस आएँ और जुड़ें पर टैप करें",
+  "iphone": "iPhone पर: कोड कॉपी करें। RouteWake में Wake Buddy खोलें, फिर \"किसी का Wake Buddy बनें\", और उसे पेस्ट करें।",
+  "copy": "कोड कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "broken": "यह लिंक अधूरा है। उनसे दोबारा भेजने को कहें।",
+  "connect": "जुड़ें",
+  "title": "RouteWake में जुड़ें",
+  "soon": "RouteWake अभी iPhone पर नहीं है। आप फिर भी मैसेज में दिया गया मैप लिंक खोल सकते हैं।"
+ },
+ "bn": {
+  "sub": "বিনামূল্যের অ্যাপ RouteWake-এ তাঁর যাত্রা লাইভ দেখুন।",
+  "get": "RouteWake নিন",
+  "back": "তারপর এই পেজে ফিরে এসে যুক্ত হোন-এ ট্যাপ করুন",
+  "iphone": "iPhone-এ: কোডটি কপি করুন। RouteWake-এ Wake Buddy খুলুন, তারপর \"কারও Wake Buddy হোন\", এবং সেটি পেস্ট করুন।",
+  "copy": "কোড কপি করুন",
+  "copied": "কপি হয়েছে",
+  "broken": "এই লিঙ্কটি অসম্পূর্ণ। আবার পাঠাতে বলুন।",
+  "connect": "যুক্ত হোন",
+  "title": "RouteWake-এ যুক্ত হোন",
+  "soon": "RouteWake এখনও iPhone-এ নেই। তবে মেসেজের ম্যাপ লিঙ্কটি খুলতে পারবেন।"
+ },
+ "si": {
+  "sub": "නොමිලේ ලැබෙන RouteWake යෙදුමෙන් ඔවුන්ගේ ගමන් සජීවීව බලන්න.",
+  "get": "RouteWake ලබාගන්න",
+  "back": "ඉන්පසු මෙම පිටුවට ආපසු පැමිණ සම්බන්ධ වන්න තට්ටු කරන්න",
+  "iphone": "iPhone හි: කේතය පිටපත් කරන්න. RouteWake හි Wake Buddy විවෘත කර, \"කෙනෙකුගේ Wake Buddy වන්න\" තෝරා, එය අලවන්න.",
+  "copy": "කේතය පිටපත් කරන්න",
+  "copied": "පිටපත් කළා",
+  "broken": "මෙම සබැඳිය සම්පූර්ණ නැත. නැවත එවන ලෙස ඉල්ලන්න.",
+  "connect": "සම්බන්ධ වන්න",
+  "title": "RouteWake හි සම්බන්ධ වන්න",
+  "soon": "RouteWake තවම iPhone සඳහා නැත. පණිවුඩයේ ඇති සිතියම් සබැඳිය ඔබට තවමත් විවෘත කළ හැක."
+ },
+ "ta": {
+  "sub": "இலவச ஆப்பான RouteWake-இல் அவரது பயணங்களை நேரலையில் பாருங்கள்.",
+  "get": "RouteWake-ஐப் பெறவும்",
+  "back": "பிறகு இந்தப் பக்கத்திற்குத் திரும்பி இணையவும் என்பதைத் தட்டவும்",
+  "iphone": "iPhone-இல்: குறியீட்டை நகலெடுக்கவும். RouteWake-இல் Wake Buddy-ஐத் திறந்து, \"ஒருவரின் Wake Buddy ஆகுங்கள்\" என்பதைத் தட்டி ஒட்டவும்.",
+  "copy": "குறியீட்டை நகலெடுக்கவும்",
+  "copied": "நகலெடுக்கப்பட்டது",
+  "broken": "இந்த இணைப்பு முழுமையாக இல்லை. மீண்டும் அனுப்பச் சொல்லுங்கள்.",
+  "connect": "இணையவும்",
+  "title": "RouteWake-இல் இணையவும்",
+  "soon": "RouteWake இன்னும் iPhone-இல் இல்லை. செய்தியில் உள்ள வரைபட இணைப்பை நீங்கள் திறக்கலாம்."
+ },
+ "th": {
+  "sub": "ดูการเดินทางของเขาแบบสดใน RouteWake แอปฟรี",
+  "get": "รับ RouteWake",
+  "back": "แล้วกลับมาที่หน้านี้และแตะ เชื่อมต่อ",
+  "iphone": "บน iPhone: คัดลอกรหัส ใน RouteWake เปิด Wake Buddy แล้วเลือก \"เป็น Wake Buddy ให้ใครสักคน\" จากนั้นวางรหัส",
+  "copy": "คัดลอกรหัส",
+  "copied": "คัดลอกแล้ว",
+  "broken": "ลิงก์นี้ไม่สมบูรณ์ ขอให้เขาส่งมาใหม่",
+  "connect": "เชื่อมต่อ",
+  "title": "เชื่อมต่อใน RouteWake",
+  "soon": "RouteWake ยังไม่มีบน iPhone แต่คุณยังเปิดลิงก์แผนที่ในข้อความได้"
+ },
+ "ja": {
+  "sub": "無料アプリRouteWakeで、移動をライブで見守れます。",
+  "get": "RouteWakeを入手",
+  "back": "このページに戻って「つながる」をタップ",
+  "iphone": "iPhoneの場合: コードをコピーし、RouteWakeで「Wake Buddy」→「誰かの Wake Buddy になる」を開いて貼り付けてください。",
+  "copy": "コードをコピー",
+  "copied": "コピーしました",
+  "broken": "このリンクは不完全です。もう一度送ってもらってください。",
+  "connect": "つながる",
+  "title": "RouteWakeでつながる",
+  "soon": "RouteWakeはまだiPhoneに対応していません。メッセージ内の地図リンクは開けます。"
+ },
+ "ko": {
+  "sub": "무료 앱 RouteWake에서 이동을 실시간으로 확인하세요.",
+  "get": "RouteWake 받기",
+  "back": "이 페이지로 돌아와 연결을 누르세요",
+  "iphone": "iPhone: 코드를 복사하세요. RouteWake에서 Wake Buddy를 열고 \"다른 사람의 Wake Buddy 되기\"를 누른 뒤 붙여넣으세요.",
+  "copy": "코드 복사",
+  "copied": "복사됨",
+  "broken": "링크가 완전하지 않습니다. 다시 보내 달라고 하세요.",
+  "connect": "연결",
+  "title": "RouteWake에서 연결",
+  "soon": "RouteWake는 아직 iPhone에서 사용할 수 없습니다. 메시지의 지도 링크는 열 수 있습니다."
+ },
+ "zh-CN": {
+  "sub": "在免费应用 RouteWake 中实时查看对方的行程。",
+  "get": "获取 RouteWake",
+  "back": "然后回到此页面，轻点“连接”",
+  "iphone": "iPhone 用户：复制代码，在 RouteWake 中打开 Wake Buddy，再选“成为别人的 Wake Buddy”，然后粘贴。",
+  "copy": "复制代码",
+  "copied": "已复制",
+  "broken": "链接不完整，请让对方重新发送。",
+  "connect": "连接",
+  "title": "在 RouteWake 中连接",
+  "soon": "RouteWake 暂时没有 iPhone 版。你仍然可以打开消息中的地图链接。"
+ },
+ "zh-TW": {
+  "sub": "在免費應用程式 RouteWake 中即時查看對方的行程。",
+  "get": "取得 RouteWake",
+  "back": "然後回到這個頁面，點「連線」",
+  "iphone": "iPhone 使用者：複製代碼，在 RouteWake 中開啟 Wake Buddy，再選「成為別人的 Wake Buddy」，然後貼上。",
+  "copy": "複製代碼",
+  "copied": "已複製",
+  "broken": "連結不完整，請對方重新傳送。",
+  "connect": "連線",
+  "title": "在 RouteWake 中連線",
+  "soon": "RouteWake 目前還沒有 iPhone 版。你仍然可以開啟訊息中的地圖連結。"
+ }
+};
+  var $ = function (id) { return document.getElementById(id); };
+  function pick() {
+    var list = navigator.languages || [navigator.language || "en"];
+    for (var i = 0; i < list.length; i++) {
+      var l = String(list[i]).toLowerCase(), base = l.split("-")[0];
+      if (base === "zh") return /tw|hk|mo|hant/.test(l) ? "zh-TW" : "zh-CN";
+      if (base === "nb" || base === "nn") base = "no";
+      if (base === "in") base = "id";
+      if (base === "tl") base = "fil";
+      if (TEXTS[base]) return base;
+    }
+    return "en";
+  }
+  var lang = pick(), t = TEXTS[lang];
+  document.documentElement.lang = lang;
+
+  // The code and the name are after the '#': they never leave this phone.
+  var hash = location.hash.slice(1);
+  var code = (hash.match(/RW1\.[A-Za-z0-9]{16,40}\.[A-Za-z0-9_-]{43}/) || [""])[0];
+  var name = "";
+  try { name = decodeURIComponent((hash.match(/(?:^|&)n=([^&]*)/) || ["", ""])[1]); } catch (e) {}
+  name = name.replace(/[\u0000-\u001f\u007f-\u009f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, "").trim().slice(0, 30);
+
+  document.title = t.title;
+  $("name").textContent = name || t.title;
+  $("sub").textContent = t.sub;
+  $("get").textContent = t.get;
+  $("back").textContent = t.back;
+  $("open").textContent = t.connect;
+  $("iphone").textContent = t.iphone;
+  $("copy").textContent = t.copy;
+  $("broken").textContent = t.broken;
+  if (!code) { $("broken").hidden = false; $("steps").hidden = true; return; }
+
+  $("open").href = "routewake://join?c=" + code + (name ? "&n=" + encodeURIComponent(name) : "");
+  var apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(navigator.userAgent);
+  if (apple) { $("play").hidden = true; $("open").hidden = true; $("back").textContent = t.iphone; $("iphone").hidden = true; }
+  if (apple && !IPHONE_APP) {
+    $("steps").hidden = true; $("broken").removeAttribute("role"); $("broken").textContent = t.soon; $("broken").hidden = false;
+  }
+  if (!IPHONE_APP) { $("ios").hidden = true; $("iphone").hidden = true; $("copy").hidden = true; }
+  if (android) { $("ios").hidden = true; $("iphone").hidden = true; $("copy").hidden = true; }
+  $("copy").addEventListener("click", function () {
+    var done = function () { $("copy").textContent = t.copied; };
+    var old = function () {
+      var box = document.createElement("textarea");
+      box.value = code; document.body.appendChild(box); box.select();
+      try { if (document.execCommand("copy")) done(); } catch (e) {}
+      box.remove();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(done, old); else old();
+  });
+})();
+</script>
+</body>
+</html>

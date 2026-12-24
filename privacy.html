@@ -13,14 +13,14 @@
 <body><main>
 <div class="top"><a class="brand" href="./"><img src="img/icon.svg" alt="" width="40" height="40">RouteWake</a><nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="delete-data.html">Delete your data</a></nav></div>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated 17 December 2026 · applies to RouteWake for Android (Wake Buddy trip sharing, formerly Trusted contacts, is available from version 24) and RouteWake for iPhone. Where the two differ, it says so below.</p>
+<p class="muted">Last updated 24 December 2026 · applies to RouteWake for Android (Wake Buddy trip sharing, formerly Trusted contacts, is available from version 24; the safety person and the private cab safeguard from version 26.6) and RouteWake for iPhone. Where the two differ, it says so below.</p>
 
 <div class="card">
 <h2 style="margin-top:0">In short</h2>
 <ul>
   <li><strong>No sign-up.</strong> You never create an account or give us your email or phone number. If you turn on Wake Buddy (trip sharing), it uses an anonymous ID.</li>
-  <li><strong>Your location stays on your phone.</strong> It is only used to ring your alarm, unless you choose to share a trip.</li>
-  <li><strong>Wake Buddy trip sharing is end-to-end encrypted</strong>, off by default, switched on per trip by you, and deleted when the trip ends.</li>
+  <li><strong>Your location stays on your phone.</strong> It is only used to ring your alarm, unless you choose to share a trip, send it to someone, or turn on the safeguard for a private cab or tuk-tuk (see below).</li>
+  <li><strong>Wake Buddy trip sharing is end-to-end encrypted</strong>, off by default and switched on per trip by you (or by an alert, if you use the private cab safeguard). The location is deleted when the trip ends.</li>
   <li><strong>We don't sell your data</strong> and don't use your location for advertising.</li>
   <li><strong>You can delete everything</strong> at any time: <a href="delete-data.html">here's how</a>.</li>
 </ul>
@@ -37,7 +37,8 @@
 <tr><td>Destinations, saved and recent places, scheduled journeys</td><td>So you can set alarms quickly</td></tr>
 <tr><td>Trip history</td><td>So you can see past trips; clear it any time in Settings</td></tr>
 <tr><td>What RouteWake learns from your trips (Android): usual trip times, roughly where regular trips start and end, and a simplified line of the road each regular trip took (at most 50 routes)</td><td>To say how long a trip usually takes, set a backup alarm, and show the road ahead on a trip you have made before. Turn it off or forget it any time in Settings; clearing trip history forgets it too. Not included in backups</td></tr>
-<tr><td>Profile: first name, birthday, gender (optional), photo (optional)</td><td>To greet you and show birthday wishes. If you use Wake Buddy, your first name is also sent, end-to-end encrypted, to the people you pair with (see below)</td></tr>
+<tr><td>Profile: first name, gender (optional), photo (optional), and your birthday if you added it in an earlier version</td><td>To greet you and show birthday wishes. If you use Wake Buddy, your first name is also sent, end-to-end encrypted, to the people you pair with (see below)</td></tr>
+<tr><td>Your safety person, and the number for the call button (Android, both optional): a name and phone number you type in or pick in your contacts app. RouteWake only receives the one contact you pick</td><td>To open a message or a call to them when you tap. We never receive them, and they are not in backups</td></tr>
 <tr><td>Settings (sounds, language, alarm options)</td><td>To remember your choices</td></tr>
 </table></div>
 <p>Uninstalling the app deletes all of it. Android may include your settings in your own Google backup, and iPhone may include your settings, places, history and profile photo in your own iCloud or computer backup. Trip-sharing keys and sign-in data are excluded from backups on both (on iPhone they are kept in the Keychain on that device only).</p>
@@ -45,8 +46,8 @@
 <h2>Wake Buddy (trip sharing)</h2>
 <p>Optional. Nothing below happens unless you set it up and switch it on for a trip.</p>
 <ul>
-  <li><strong>What it does:</strong> you pair with people you trust (in person with a QR code, or with a one-time code that expires after 15 minutes, confirmed with a 4-digit safety code). When you start an alarm you can share that one trip with some of them. They see it live, are told when you're nearly there or haven't stopped your alarm, and, if you allowed it, can make your alarm ring.</li>
-  <li><strong>What is sent:</strong> while a trip is shared, your location, destination, distance, arrival estimate, battery level and trip events go only to the contacts you chose. A notification shows the whole time, with a <em>Stop sharing</em> button.</li>
+  <li><strong>What it does:</strong> you pair with people you trust (in person with a QR code, or with a one-time code that expires after 15 minutes, or with a one-time link that works for up to 24 hours, always confirmed with a 4-digit safety code). When you start an alarm you can share that one trip with some of them. They see it live, are told when you're nearly there or haven't stopped your alarm, and, if you allowed it, can make your alarm ring.</li>
+  <li><strong>What is sent:</strong> while a trip is shared, your location, destination, distance, arrival estimate, the kind of ride (such as bus, train or private cab), battery level and trip events go only to the contacts you chose. A notification shows the whole time, with a <em>Stop sharing</em> button.</li>
   <li><strong>End-to-end encrypted:</strong> the data is encrypted on your phone (AES-256-GCM, with keys agreed between the two phones using X25519). Neither we nor our service provider can read it. Encryption keys and the names you give your contacts never leave your phone.</li>
   <li><strong>Your first name:</strong> when you pair, your profile's first name is sent to the other person, end-to-end encrypted, so their phone can show who you are. Only they can read it.</li>
   <li><strong>What our service provider holds:</strong> an anonymous ID (no email or phone number), your first name in encrypted form only, a notification token (Android only: the iPhone app does not use one), which anonymous IDs are paired and what each may do, and the encrypted trip data while the trip runs.</li>
@@ -55,12 +56,26 @@
   <li><strong>Children:</strong> sharing starts off on every trip and a notification shows whenever a trip is shared. Under-13s should only use it when a parent or carer sets it up.</li>
 </ul>
 
+<h3>The safeguard for private cabs and tuk-tuks (Android)</h3>
+<p>If you tell RouteWake you are in a private cab or tuk-tuk, it checks on your phone whether the ride keeps going away from your destination, and asks if you are OK. If you tap <em>I need help</em>, or don't answer within a minute, RouteWake starts sharing that trip by itself and alerts your Wake Buddies: the ones you are sharing the trip with, or all of them if you aren't sharing it. This needs an internet connection.</p>
+<p>While the alert is open your location is sent about every 30 seconds, until you say you're OK, stop sharing or end the trip, for at most 12 hours. The location is deleted when the trip ends. The alert's message (what happened, when, and the destination) stays, end-to-end encrypted, until 12 hours after sharing began, so that a Wake Buddy who missed it can still see it. It is then no longer readable, and is deleted the next time you use RouteWake.</p>
+
+<h3>Your safety person (Android)</h3>
+<p>You can save one person's name and phone number on your phone. When you tap <em>Send my location</em>, RouteWake writes a message with your location, a map link and, if you are on a trip, your destination and arrival time. <strong>Nothing is sent until you press send yourself</strong> in WhatsApp, your messages app or the app you choose. That app then delivers it under its own privacy policy, and we get no copy. Anyone who has the message can see the location in it, and we can't call it back, so check the number and only send it to someone you trust. Get the person's agreement before you save their number.</p>
+<p>If you choose <em>Let them follow me live</em>, the message also has a link. The link works once and for up to 24 hours, and the person can see nothing until you have checked a code and approved them. The private part of the link is never sent to our website. From then on they are a Wake Buddy like any other, and you can remove them at any time.</p>
+
+<h3>If you follow someone (Android)</h3>
+<p>To connect, RouteWake creates an anonymous ID for you and sends your first name to that person, end-to-end encrypted. Your own location is not shared. You only get their alerts while RouteWake is open on your phone.</p>
+
+<h3>What RouteWake can't promise</h3>
+<p>RouteWake is not an emergency service and does not replace calling one. Location can be wrong or out of date, and messages and alerts can be late or not arrive: they depend on GPS, signal, battery, the phone's settings and other companies' services. You decide who gets your location, and that person is responsible for what they do with it. Nothing here limits any liability that the law does not allow us to limit.</p>
+
 <h2>Services RouteWake uses</h2>
 <div class="wrap"><table>
 <tr><th>Service</th><th>What it receives</th></tr>
 <tr><td>Map tiles: OpenFreeMap for the 3D map (the default) and the OpenStreetMap Foundation for the classic map</td><td>Requests for the map squares you look at, with your IP address, like any website. No account or ID.</td></tr>
 <tr><td>Place search (Android's built-in geocoder, provided by Google)</td><td>The words you search for and the map points you pick, to turn them into place names.</td></tr>
-<tr><td>Google AdMob (ads)</td><td>To show ads: a banner, and at most one full-screen ad every few hours, never while your alarm is ringing. AdMob receives your device's advertising ID, IP address, device and app information and ad interactions, as described in <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>. In the UK and EU you are asked for consent first and can change it in <em>Settings → Ad privacy options</em>. Your location is not passed to ads by RouteWake.</td></tr>
+<tr><td>Google AdMob (ads)</td><td>To show ads: a banner and, now and then, a full-screen ad just after a trip starts or after it has finished, never while your alarm is ringing. AdMob receives your device's advertising ID, IP address, device and app information and ad interactions, as described in <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>. In the UK and EU you are asked for consent first and can change it in <em>Settings → Ad privacy options</em>. Your location is not passed to ads by RouteWake.</td></tr>
 <tr><td>Ad partners through AdMob (Android): <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Ads</a> and <a href="https://liftoff.io/privacy-policy/">Liftoff Monetize</a></td><td>AdMob may let these networks bid to fill an ad space. The network that shows an ad receives the same kind of information as AdMob (advertising ID, IP address, device and app information, ad interactions), under your consent choice above. RouteWake does not send them your location.</td></tr>
 <tr><td>RouteWake stop data, served from GitHub Pages (Android)</td><td>The app downloads public stop and route files for the areas around your trips and saved places, so it can count the stops left. GitHub receives these requests with your IP address, like any website. No account or ID. You can switch this off in <em>Settings → Stops and offline areas</em>.</td></tr>
 <tr><td>Transport for London (live times, Android, London buses only)</td><td>Once RouteWake knows which bus line you're on, it asks TfL's public service about once a minute when the next bus reaches your stop. It sends only the stop IDs and the line, with your IP address. Switch it off in <em>Settings → Stops and offline areas → Live times (London buses)</em>.</td></tr>
@@ -80,7 +95,7 @@
 <h2>Legal basis (UK GDPR)</h2>
 <ul>
   <li>On-device features: needed to provide the app you asked for; nothing leaves your phone.</li>
-  <li>Trip sharing: your consent, given per contact and per trip, which you can withdraw at any time.</li>
+  <li>Trip sharing: your consent, given per contact and per trip, which you can withdraw at any time. For the private cab safeguard, you give it by choosing "Private cab or tuk-tuk" for that trip.</li>
   <li>Advertising: your consent where the law requires it (UK/EU), otherwise our legitimate interest in keeping the app free. On iPhone ads are never personalised.</li>
 </ul>
 
