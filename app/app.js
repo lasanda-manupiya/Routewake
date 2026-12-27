@@ -51,8 +51,7 @@ function advert(id, slot) {
     document.head.append(s);
   }
   const ins = el('ins', '', 'adsbygoogle');
-  ins.style.display = 'block'; ins.dataset.adClient = ads.client; ins.dataset.adSlot = slot;
-  ins.dataset.adFormat = 'auto'; ins.dataset.fullWidthResponsive = 'true';
+  ins.style.cssText = 'display:inline-block;width:320px;height:100px;max-width:100%'; ins.dataset.adClient = ads.client; ins.dataset.adSlot = slot;
   box.append(ins); box.hidden = false;
   (window.adsbygoogle = window.adsbygoogle || []).push({});
 }

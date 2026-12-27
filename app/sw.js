@@ -1,6 +1,6 @@
 // RouteWake web version: keeps the app's own files on the phone so it opens without signal.
 // Raise the number whenever a file in FILES changes.
-const CACHE = 'routewake-app-1';
+const CACHE = 'routewake-app-2';
 const FILES = ['./', 'app.css', 'app.js', 'core.js', 'manifest.webmanifest', 'media/alarm.m4a', 'media/chime.m4a',
   'icons/icon-192.png', 'icons/apple-touch-icon.png', 'vendor/maplibre-gl.css', 'vendor/maplibre-gl.mjs', 'vendor/maplibre-gl-worker.mjs'];
 
