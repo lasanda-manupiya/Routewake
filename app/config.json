@@ -1,0 +1,5 @@
+{
+  "_help": "appStoreUrl: put the App Store link here on the day Apple approves RouteWake; everyone who opens the web version then sees it. ads.on: set to true only after Google AdSense has approved this website, with the ad unit numbers filled in and Google's consent message switched on for the UK and EU.",
+  "appStoreUrl": "",
+  "ads": { "on": false, "client": "ca-pub-6505952215452485", "homeSlot": "", "doneSlot": "" }
+}

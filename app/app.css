@@ -1,0 +1,88 @@
+/* RouteWake web version. Always the night colours of the app: it is used half asleep. */
+:root { --navy:#0a1533; --navy2:#132452; --line:#2a3d70; --ink:#f3f7ff; --muted:#b9c7e6; --amber:#ffc02e; --blue:#a9ccff; --red:#ff8d7e; color-scheme:dark; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+html { background:var(--navy); -webkit-text-size-adjust:100%; }
+body { margin:0; min-height:100dvh; background:var(--navy); color:var(--ink); font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; -webkit-tap-highlight-color:transparent; overscroll-behavior-y:none; }
+header { display:flex; align-items:center; gap:10px; padding:calc(10px + env(safe-area-inset-top)) 16px 10px; max-width:640px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:9px; margin-right:auto; color:var(--ink); font-weight:800; font-size:19px; letter-spacing:-.02em; text-decoration:none; }
+main { max-width:640px; margin:0 auto; padding:0 16px calc(28px + env(safe-area-inset-bottom)); }
+h1 { font-size:27px; line-height:1.18; letter-spacing:-.02em; margin:10px 0 14px; text-wrap:balance; overflow-wrap:anywhere; }
+h1:focus { outline:none; }
+h2 { font-size:18px; margin:22px 0 8px; }
+h3 { font-size:17px; margin:20px 0 6px; }
+p { margin:0 0 12px; }
+a { color:var(--blue); }
+.note { color:var(--muted); font-size:15px; }
+.foot { margin-top:22px; }
+button, input { font:inherit; color:inherit; }
+button { cursor:pointer; touch-action:manipulation; }
+:focus-visible { outline:3px solid var(--amber); outline-offset:3px; }
+.link { background:none; border:0; padding:6px 0; color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+.pill { background:var(--amber); color:#0a1533; border:0; border-radius:999px; font-weight:700; font-size:14px; padding:12px 13px; white-space:nowrap; }
+/* Nothing extra to read or press by mistake during a trip */
+[data-screen=trip] #news, [data-screen=trip] #install, [data-screen=done] #news { display:none; }
+.round { width:44px; height:44px; border-radius:50%; border:1px solid var(--line); background:var(--navy2); font-weight:800; display:grid; place-items:center; padding:0; flex:none; }
+.big { display:block; width:100%; min-height:58px; background:var(--amber); color:#0a1533; border:0; border-radius:16px; font-weight:800; font-size:19px; margin:18px 0 12px; }
+.big:disabled { opacity:.6; }
+.soft { min-height:52px; background:var(--navy2); border:1px solid var(--line); border-radius:14px; font-weight:650; padding:0 14px; }
+.wide { width:100%; }
+.quiet { display:block; width:100%; min-height:52px; margin-top:12px; background:none; border:0; color:var(--red); font-weight:700; }
+.news { background:var(--navy2); border-left:4px solid var(--amber); border-radius:10px; padding:12px 14px; margin:4px 0 14px; font-size:15px; }
+
+input[type=search] { width:100%; min-height:54px; border-radius:16px; border:1px solid var(--line); background:#fff; color:#0f1f42; padding:0 16px; font-size:17px; -webkit-appearance:none; appearance:none; }
+input[type=search]::placeholder { color:#5d6b86; }
+.list { list-style:none; margin:8px 0 14px; padding:0; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+.list li + li { border-top:1px solid var(--line); }
+.list button { display:flex; width:100%; gap:12px; align-items:center; text-align:left; background:var(--navy2); border:0; padding:12px 14px; min-height:56px; }
+.list span { flex:1; min-width:0; overflow-wrap:anywhere; }
+.list small { display:block; color:var(--muted); font-size:14px; }
+.list em { font-style:normal; color:var(--muted); font-size:14px; white-space:nowrap; }
+
+#mapBox { position:relative; height:min(48dvh,440px); min-height:280px; margin-top:12px; border-radius:18px; overflow:hidden; border:1px solid var(--line); background:var(--navy2); }
+#map { position:absolute; inset:0; }
+#map.maplibregl-map { font:12px/1.4 system-ui,-apple-system,sans-serif; }
+#locate { position:absolute; right:10px; top:10px; z-index:2; }
+#mapHint { position:absolute; left:10px; top:10px; right:64px; z-index:2; margin:0; width:max-content; max-width:calc(100% - 74px); background:rgba(10,21,51,.86); padding:9px 13px; border-radius:12px; font-size:14px; font-weight:600; pointer-events:none; }
+.maplibregl-ctrl-attrib { color:#0f1f42; } .maplibregl-ctrl-attrib a { color:#0f1f42; }
+
+fieldset { border:0; padding:0; margin:18px 0 0; } legend { font-weight:700; padding:0; margin-bottom:10px; }
+#radii { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+#radii label { position:relative; }
+#radii input { position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; }
+#radii span { display:grid; place-items:center; min-height:52px; border:2px solid var(--line); border-radius:14px; background:var(--navy2); font-weight:700; }
+#radii input:checked + span { border-color:var(--amber); color:var(--amber); }
+#radii input:focus-visible + span { outline:3px solid var(--amber); outline-offset:3px; }
+
+#trip { text-align:center; padding-top:10px; }
+.to { color:var(--muted); margin:0; } #trip h1 { margin-top:2px; }
+#left { font-size:clamp(46px,17vw,84px); line-height:1.05; font-weight:800; letter-spacing:-.04em; margin:14px 0 4px; font-variant-numeric:tabular-nums; }
+#left.words { font-size:30px; letter-spacing:-.02em; margin:26px 0 14px; }
+#eta { color:var(--muted); min-height:1.5em; }
+.bar { height:10px; border-radius:5px; background:var(--navy2); overflow:hidden; margin:8px 0 18px; }
+.bar i { display:block; height:100%; width:0; background:var(--amber); border-radius:5px; transition:width .6s; }
+.warn { background:#4a1d1a; border:1px solid var(--red); border-radius:14px; padding:12px 14px; text-align:left; }
+.keep { text-align:left; background:var(--navy2); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:12px; }
+.keep span { display:block; color:var(--muted); font-size:15px; margin-top:2px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px; }
+
+#dark { position:fixed; inset:0; z-index:20; background:#000; color:#8d99b5; display:grid; align-content:center; justify-items:center; text-align:center; padding:24px; user-select:none; -webkit-user-select:none; }
+#darkLeft { font-size:64px; font-weight:800; margin:0; font-variant-numeric:tabular-nums; } #darkWarn { color:var(--red); }
+#darkOff { margin-top:60px; background:none; color:#8d99b5; border:1px solid #333c50; border-radius:999px; padding:16px 24px; -webkit-touch-callout:none; touch-action:none; }
+
+#ring { position:fixed; inset:0; z-index:30; background:var(--amber); color:#0a1533; display:grid; align-content:center; text-align:center; padding:24px; animation:flash 1s steps(2) infinite; }
+@keyframes flash { 50% { background:#fff; } }
+#ring h1 { font-size:46px; margin:0 0 8px; } #ring p { font-size:20px; } .bell { font-size:84px !important; line-height:1; margin:0 0 12px; }
+#stop { min-height:120px; margin-top:26px; border:0; border-radius:26px; background:#0a1533; color:#fff; font-size:30px; font-weight:800; }
+@media (prefers-reduced-motion:reduce) { #ring { animation:none; } .bar i { transition:none; } }
+
+dialog { width:min(560px,calc(100vw - 24px)); max-height:calc(100dvh - 40px); overflow:auto; border:1px solid var(--line); border-radius:22px; background:var(--navy2); color:var(--ink); padding:22px; }
+dialog::backdrop { background:rgba(3,8,22,.72); }
+dialog h2:focus { outline:none; } dialog h2 { margin-top:0; font-size:22px; line-height:1.2; } dialog li { margin:0 0 10px; } dialog ul, dialog ol { padding-left:22px; }
+#steps { list-style:none; padding:0; counter-reset:s; }
+#steps li { counter-increment:s; display:flex; gap:12px; align-items:flex-start; margin:0 0 16px; }
+#steps li::before { content:counter(s); flex:none; width:30px; height:30px; border-radius:50%; background:var(--amber); color:#0a1533; font-weight:800; display:grid; place-items:center; }
+#steps svg { vertical-align:-5px; margin:0 3px; }
+.ad { margin:40px 0 8px; min-height:100px; text-align:center; } .ad::before { content:"Advertisement"; display:block; font-size:12px; color:var(--muted); margin-bottom:6px; }
+@media (max-width:420px) { header { gap:8px; } .brand { font-size:17px; gap:7px; } .brand img { width:30px; height:30px; } .pill { padding:12px 11px; } }
+@media (max-width:360px) { .pill { font-size:13px; white-space:normal; max-width:104px; padding:7px 10px; line-height:1.2; } }
