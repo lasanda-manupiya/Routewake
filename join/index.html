@@ -313,7 +313,7 @@
 
   // The code and the name are after the '#': they never leave this phone.
   var hash = location.hash.slice(1);
-  var code = (hash.match(/RW1\.[A-Za-z0-9]{16,40}\.[A-Za-z0-9_-]{43}/) || [""])[0];
+  var code = (hash.match(/RW1\.[A-Za-z0-9]{16,40}\.[A-Za-z0-9_-]{43}(?:\.[A-Za-z0-9_-]{43})?/) || [""])[0];
   var name = "";
   try { name = decodeURIComponent((hash.match(/(?:^|&)n=([^&]*)/) || ["", ""])[1]); } catch (e) {}
   name = name.replace(/[\u0000-\u001f\u007f-\u009f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, "").trim().slice(0, 30);
