@@ -15,6 +15,7 @@
 <link rel="alternate" hreflang="ms-MY" href="https://routewake.lasandamanupiya.co.uk/my/">
 <link rel="alternate" hreflang="en-NZ" href="https://routewake.lasandamanupiya.co.uk/nz/">
 <link rel="alternate" hreflang="en-IN" href="https://routewake.lasandamanupiya.co.uk/in/">
+<link rel="alternate" hreflang="en-LK" href="https://routewake.lasandamanupiya.co.uk/lk/">
 <link rel="alternate" hreflang="x-default" href="https://routewake.lasandamanupiya.co.uk/">
 <link rel="canonical" href="https://routewake.lasandamanupiya.co.uk/">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -42,6 +43,7 @@
    "name": "RouteWake",
    "alternateName": [
     "RouteWake: Location Alarm",
+    "RouteWake: Bus & Train Alarm",
     "Route Wake"
    ],
    "url": "https://routewake.lasandamanupiya.co.uk/",
@@ -57,7 +59,7 @@
    "alternateName": "RouteWake",
    "operatingSystem": "Android 7.0 or later",
    "applicationCategory": "TravelApplication",
-   "description": "A free bus stop alarm and location alarm for buses, trains, trams and coaches. Choose your stop and your phone rings before you get there. In 10 countries it counts the stops left. In a private cab or tuk-tuk it checks if the ride keeps going the wrong way. Wake Buddy lets someone you trust follow your trip and ring your alarm. No sign-up.",
+   "description": "A free bus stop alarm and location alarm for buses, trains, trams and coaches. Choose your stop and your phone rings before you get there. In 11 countries it counts the stops left. In a private cab or tuk-tuk it checks if the ride keeps going the wrong way. Wake Buddy lets someone you trust follow your trip and ring your alarm. No sign-up.",
    "url": "https://routewake.lasandamanupiya.co.uk/",
    "downloadUrl": "https://play.google.com/store/apps/details?id=com.lasanda.routewake",
    "installUrl": "https://play.google.com/store/apps/details?id=com.lasanda.routewake",
@@ -65,7 +67,9 @@
    "sameAs": [
     "https://play.google.com/store/apps/details?id=com.lasanda.routewake",
     "https://www.indiehackers.com/product/routewake",
-    "https://www.producthunt.com/products/routewake"
+    "https://www.producthunt.com/products/routewake",
+    "https://www.linkedin.com/company/routewake",
+    "https://www.facebook.com/profile.php?id=61598208207320"
    ],
    "screenshot": [
     "https://routewake.lasandamanupiya.co.uk/img/pin.jpg",
@@ -105,7 +109,7 @@
     "Location alarm with a 100 m to 10 km radius",
     "Almost-there heads-up and escalating alarm",
     "Missed-stop detection",
-    "Counts the stops left on buses, trams, metros and trains in the UK, Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland and Indian cities, using open stop data that works offline",
+    "Counts the stops left on buses, trams, metros and trains in the UK, Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland, Indian cities and on trains in Sri Lanka, using open stop data that works offline",
     "Wake me one stop before your stop",
     "Spoken stop announcements: 'Now passing Kings Road. 3 stops to go.'",
     "Live arrival times for London buses (TfL)",
@@ -134,7 +138,8 @@
    "@type": "Person",
    "@id": "https://routewake.lasandamanupiya.co.uk/#publisher",
    "name": "Lasanda Manupiya Illeperuma",
-   "url": "https://routewake.lasandamanupiya.co.uk/"
+   "alternateName": "Lasanda Manupiya",
+   "url": "https://lasandamanupiya.co.uk/"
   },
   {
    "@type": "FAQPage",
@@ -152,7 +157,7 @@
      "name": "What is the best app to wake me before my bus stop?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It depends on where you travel. If you have an Android phone and travel in one of RouteWake's 10 stop-counting countries, such as the UK, RouteWake knows the real stops, counts them down and can wake you one stop early, for free. Anywhere else, any distance alarm works, including RouteWake."
+      "text": "It depends on where you travel. If you have an Android phone and travel in one of RouteWake's 11 stop-counting countries, such as the UK, RouteWake knows the real stops, counts them down and can wake you one stop early, for free. Anywhere else, any distance alarm works, including RouteWake."
      }
     },
     {
@@ -184,7 +189,7 @@
      "name": "Can RouteWake count the stops to my stop?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, in 10 countries. Pick a real bus stop, station or tram stop and RouteWake works out which line you're on as you travel, then shows how many stops are left ('3 stops to go'), can read each stop aloud, and can wake you one stop before yours. It uses open stop data (NaPTAN, the Bus Open Data Service and OpenStreetMap) downloaded to your phone, so it works without signal. In Great Britain, bus stop counting covers England; in Scotland and Wales RouteWake knows the stops but not yet the bus stop order. Stop counting also works in Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland and major Indian cities. Anywhere else in the world you can still set an alarm by distance."
+      "text": "Yes, in 11 countries. Pick a real bus stop, station or tram stop and RouteWake works out which line you're on as you travel, then shows how many stops are left ('3 stops to go'), can read each stop aloud, and can wake you one stop before yours. It uses open stop data (NaPTAN, the Bus Open Data Service and OpenStreetMap) downloaded to your phone, so it works without signal. In Great Britain, bus stop counting covers England; in Scotland and Wales RouteWake knows the stops but not yet the bus stop order. Stop counting also works in Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland, major Indian cities and on trains in Sri Lanka. Anywhere else in the world you can still set an alarm by distance."
      }
     },
     {
@@ -245,10 +250,10 @@
     },
     {
      "@type": "Question",
-     "name": "Does it work underground?",
+     "name": "Does RouteWake work on the Underground?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "GPS usually drops out in tunnels. RouteWake then carries on counting your stops as an estimate, tells you it has lost signal and sets a backup alarm by itself."
+      "text": "Yes, as an estimate. GPS usually drops out in tunnels, so RouteWake carries on counting your stops from your last speed, marks the count as estimated and sets a backup alarm by itself. Start the alarm before you go underground, while there is still a GPS signal."
      }
     },
     {
@@ -327,8 +332,8 @@
         <li><strong>Works without signal</strong> Stop data is saved on your phone. Underground, the count carries on as an estimate and a backup alarm is set by itself.</li>
         <li><strong>London live times</strong> See when your bus should reach your stop, live from Transport for London.</li>
       </ul>
-      <p>It counts stops in 10 countries. Anywhere else in the world, set your alarm by distance, from 100 m to 10 km.</p>
-      <ul class="chips"><li><a href="uk-bus-stop-alarm.html">United Kingdom</a></li><li><a href="de/" hreflang="de">Deutschland</a></li><li><a href="nl/" hreflang="nl">Nederland</a></li><li><a href="ie/">Ireland</a></li><li><a href="ch/" hreflang="de-CH">Schweiz</a></li><li><a href="no/" hreflang="nb">Norge</a></li><li><a href="cz/" hreflang="cs">Praha</a></li><li><a href="my/" hreflang="ms">Malaysia</a></li><li><a href="nz/">Auckland</a></li><li><a href="in/">India</a></li></ul>
+      <p>It counts stops in 11 countries. Anywhere else in the world, set your alarm by distance, from 100 m to 10 km.</p>
+      <ul class="chips"><li><a href="uk-bus-stop-alarm.html">United Kingdom</a></li><li><a href="de/" hreflang="de">Deutschland</a></li><li><a href="nl/" hreflang="nl">Nederland</a></li><li><a href="ie/">Ireland</a></li><li><a href="ch/" hreflang="de-CH">Schweiz</a></li><li><a href="no/" hreflang="nb">Norge</a></li><li><a href="cz/" hreflang="cs">Praha</a></li><li><a href="my/" hreflang="ms">Malaysia</a></li><li><a href="nz/">Auckland</a></li><li><a href="in/">India</a></li><li><a href="lk/">Sri Lanka</a></li></ul>
       <p><a href="countries.html">What's covered in each country</a></p>
     </div>
     <div class="pic"><img class="phone" src="img/ui/map-pin.webp" alt="Choosing King's Cross in RouteWake: how you're travelling, which bus to take, and Set alarm" width="520" height="1135" loading="lazy"></div>
@@ -402,9 +407,9 @@
       <div><h3>Heavy sleepers</h3><p>Volume and vibration that keep rising, a flashing screen, and an optional sum or shake to switch it off.</p></div>
       <div><h3>Blind and partially sighted travellers</h3><p>Works with TalkBack and reads stops aloud. "Where am I?" tells you how far you have left. <a href="talking-bus-stop-alarm.html">Talking bus stop alarm</a></p></div>
       <div><h3>Night bus riders</h3><p>A clear 3D map, nap mode and an SOS button. <a href="london-night-bus-alarm.html">London night bus alarm</a></p></div>
-      <div><h3>Commuters</h3><p>Home and Work buttons, saved places, scheduled journeys with a reminder, and your trip history.</p></div>
+      <div><h3>Train commuters</h3><p>Wake up one station before yours, even when the train is late. Home and Work buttons for the trips you make most. <a href="train-station-alarm.html">Train station alarm</a></p></div>
       <div><h3>People riding home alone</h3><p>A check that rings if a cab or tuk-tuk goes the wrong way. <a href="cab-tuk-tuk-safety.html">Cab and tuk-tuk safety</a></p></div>
-      <div><h3>Still choosing?</h3><p>An honest look at the three kinds of stop alarm, and which suits you. <a href="bus-stop-alarm-apps-compared.html">Stop alarm apps compared</a></p></div>
+      <div><h3>Still choosing?</h3><p>Twelve stop alarm apps side by side, with what each does when GPS drops out. <a href="bus-stop-alarm-apps-compared.html">Stop alarm apps compared</a></p></div>
     </div>
   </div>
 </section>
@@ -429,11 +434,11 @@
   <div class="inner">
     <h2>Questions</h2>
     <details><summary>How does RouteWake wake me before my stop?</summary><p>You pick your stop on the map or by search and choose how close you want to be (100 m to 10 km). RouteWake follows your GPS location while the alarm runs and rings, vibrates and reads out your stop's name as you approach. It also notices if you go past your stop.</p></details>
-    <details><summary>What is the best app to wake me before my bus stop?</summary><p>It depends on where you travel. If you have an Android phone and travel in one of RouteWake's 10 stop-counting countries, such as the UK, RouteWake knows the real stops, counts them down and can wake you one stop early, for free. Anywhere else, any distance alarm works, including RouteWake.</p></details>
+    <details><summary>What is the best app to wake me before my bus stop?</summary><p>It depends on where you travel. If you have an Android phone and travel in one of RouteWake's 11 stop-counting countries, such as the UK, RouteWake knows the real stops, counts them down and can wake you one stop early, for free. Anywhere else, any distance alarm works, including RouteWake.</p></details>
     <details><summary>What is Wake Buddy?</summary><p>Wake Buddy lets someone you trust, like a parent, partner or carer, follow one trip live. They are told when you're nearly there or haven't stopped your alarm, and if you allow it they can make your alarm ring from their phone. You pair in person or with a one-time code, and you switch sharing on for each trip.</p></details>
     <details><summary>Is RouteWake private? What data do you store?</summary><p>No sign-up, email or phone number. Your places, trips and profile stay on your phone. Only if you use Wake Buddy, an anonymous ID and the encrypted trip go through Google Firebase in London; the trip is end-to-end encrypted so only your paired phones can read it, and your location is deleted when the trip ends. Your first name is shared, encrypted, with the people you pair with. You can delete everything from the app.</p></details>
     <details><summary>Is RouteWake free?</summary><p>Yes. RouteWake is free on Google Play. It is supported by ads: a banner and an occasional full-screen ad just after a trip starts or after it has finished, never while your alarm is ringing.</p></details>
-    <details><summary>Can RouteWake count the stops to my stop?</summary><p>Yes, in 10 countries. Pick a real bus stop, station or tram stop and RouteWake works out which line you're on as you travel, then shows how many stops are left ('3 stops to go'), can read each stop aloud, and can wake you one stop before yours. It uses open stop data (NaPTAN, the Bus Open Data Service and OpenStreetMap) downloaded to your phone, so it works without signal. In Great Britain, bus stop counting covers England; in Scotland and Wales RouteWake knows the stops but not yet the bus stop order. Stop counting also works in Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland and major Indian cities. Anywhere else in the world you can still set an alarm by distance.</p></details>
+    <details><summary>Can RouteWake count the stops to my stop?</summary><p>Yes, in 11 countries. Pick a real bus stop, station or tram stop and RouteWake works out which line you're on as you travel, then shows how many stops are left ('3 stops to go'), can read each stop aloud, and can wake you one stop before yours. It uses open stop data (NaPTAN, the Bus Open Data Service and OpenStreetMap) downloaded to your phone, so it works without signal. In Great Britain, bus stop counting covers England; in Scotland and Wales RouteWake knows the stops but not yet the bus stop order. Stop counting also works in Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland, major Indian cities and on trains in Sri Lanka. Anywhere else in the world you can still set an alarm by distance.</p></details>
     <details><summary>Does RouteWake work on London buses?</summary><p>Yes. It counts the stops left on your bus and, once it knows your line, shows a live arrival time for your stop from Transport for London. Night buses work the same way, with a clear 3D map and nap mode.</p></details>
     <details><summary>Does RouteWake work for blind or partially sighted travellers?</summary><p>Yes. It works with TalkBack, reads trip updates aloud, and a 'Where am I?' button tells you where you are and how far you have left. Wake Buddy lets a carer keep an eye on the trip.</p></details>
     <details><summary>Is there an iPhone version?</summary><p>The iPhone app is in App Store review. Until it is out, you can use the <a href="app/">web version</a> on your iPhone: it rings before your stop while it is open with the screen on. We'll say on this page and in the web version as soon as it is in the App Store.</p></details>
@@ -441,7 +446,7 @@
     <details><summary>Does it work with the screen off?</summary><p>Yes. RouteWake runs a location service with a notification while an alarm is set. Some phones stop apps in the background to save battery; RouteWake has a check that shows what to change on Samsung, Xiaomi, OPPO, vivo, Huawei and Tecno phones.</p></details>
     <details><summary>Does it drain my battery?</summary><p>Location is only used while an alarm is running. RouteWake checks it less often while you are far from your stop, and stops as soon as you arrive or end the trip.</p></details>
     <details><summary>Does it need mobile data?</summary><p>The alarm itself works offline using GPS. Where RouteWake knows the stops, stop search and stop counting work offline too once the area has downloaded. Maps, place search and Wake Buddy need a connection.</p></details>
-    <details><summary>Does it work underground?</summary><p>GPS usually drops out in tunnels. RouteWake then carries on counting your stops as an estimate, tells you it has lost signal and sets a backup alarm by itself.</p></details>
+    <details><summary>Does RouteWake work on the Underground?</summary><p>Yes, as an estimate. GPS usually drops out in tunnels, so RouteWake carries on counting your stops from your last speed, marks the count as estimated and sets a backup alarm by itself. Start the alarm before you go underground, while there is still a GPS signal.</p></details>
     <details><summary>Which languages does it speak?</summary><p>English, Deutsch, Nederlands, Français, Italiano, Čeština, Norsk, 日本語, 한국어, 简体中文, 繁體中文, Bahasa Indonesia, Bahasa Melayu, Filipino, ไทย, Tiếng Việt, हिन्दी, বাংলা, සිංහල and தமிழ்.</p></details>
   </div>
 </section>
@@ -450,8 +455,8 @@
 <div class="in">
   <div class="cta"><p>Sleep on the way. Wake up in time.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.lasanda.routewake">Get RouteWake free on Google Play</a></div>
   <div class="cols">
-    <div><h2>Use it for</h2><ul><li><a href="app/">RouteWake on iPhone</a></li><li><a href="uk-bus-stop-alarm.html">UK bus stop alarm</a></li><li><a href="london-night-bus-alarm.html">London night bus alarm</a></li><li><a href="talking-bus-stop-alarm.html">Talking bus stop alarm</a></li><li><a href="cab-tuk-tuk-safety.html">Cab and tuk-tuk safety</a></li></ul></div>
-    <div><h2>Countries</h2><ul><li><a href="countries.html">All 10 countries</a></li><li><a href="de/" hreflang="de">Deutschland</a></li><li><a href="nl/" hreflang="nl">Nederland</a></li><li><a href="ie/">Ireland</a></li><li><a href="in/">India</a></li></ul></div>
+    <div><h2>Use it for</h2><ul><li><a href="app/">RouteWake on iPhone</a></li><li><a href="uk-bus-stop-alarm.html">UK bus stop alarm</a></li><li><a href="train-station-alarm.html">Train station alarm</a></li><li><a href="london-night-bus-alarm.html">London night bus alarm</a></li><li><a href="talking-bus-stop-alarm.html">Talking bus stop alarm</a></li><li><a href="cab-tuk-tuk-safety.html">Cab and tuk-tuk safety</a></li></ul></div>
+    <div><h2>Countries</h2><ul><li><a href="countries.html">All 11 countries</a></li><li><a href="de/" hreflang="de">Deutschland</a></li><li><a href="nl/" hreflang="nl">Nederland</a></li><li><a href="ie/">Ireland</a></li><li><a href="in/">India</a></li><li><a href="lk/">Sri Lanka</a></li></ul></div>
     <div><h2>Learn more</h2><ul><li><a href="bus-stop-alarm-apps-compared.html">Stop alarm apps compared</a></li><li><a href="how-it-works-video.html">How it works video</a></li><li><a href="night-bus-video.html">Night bus video</a></li></ul></div>
     <div><h2>Privacy and help</h2><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="delete-data.html">Delete your data</a></li><li><a href="mailto:lasandamanupiya@gmail.com">Contact</a></li></ul></div>
   </div>

@@ -23,7 +23,7 @@
       "@type": "WebPage",
       "@id": "https://routewake.lasandamanupiya.co.uk/uk-bus-stop-alarm.html",
       "name": "A UK bus stop alarm that counts your stops",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "about": {
         "@id": "https://routewake.lasandamanupiya.co.uk/#app"
       },
@@ -41,7 +41,7 @@
           "name": "What is the best app to wake me before my bus stop in the UK?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you have an Android phone and travel by bus in England, or by train or tram anywhere in Great Britain, RouteWake is made for this: it is free, knows the real stops, counts them down ('3 stops to go') and can wake you one stop before yours, or at a distance from 100 m to 10 km. It isn't on iPhone yet; there, use a distance alarm such as OmniBuzz."
+            "text": "If you have an Android phone and travel by bus in England, or by train or tram anywhere in Great Britain, RouteWake is made for this: it is free, knows the real stops, counts them down ('3 stops to go') and can wake you one stop before yours, or at a distance from 100 m to 10 km. It isn't on iPhone yet; there, use RouteWake's web version or a distance alarm from the App Store."
           }
         },
         {
@@ -74,6 +74,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "From open data: NaPTAN for stop locations, the Bus Open Data Service for the order of stops on bus routes in England, and OpenStreetMap for train, tram and other rail routes. It is refreshed regularly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on the London Underground?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, as an estimate. GPS usually drops out in tunnels, so RouteWake carries on counting your stops from your last speed, marks the count as estimated and sets a backup alarm by itself. Start the alarm before you go underground, while there is still a GPS signal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an alarm for train stations too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pick any railway, Tube or tram station in Great Britain and RouteWake can wake you one station before it, or up to 10 km away. How far ahead to set a train alarm"
           }
         }
       ]
@@ -127,7 +143,7 @@
   <tr><td>Buses in Scotland and Wales</td><td>Stop search and an alarm at your stop; stop counting isn't available yet</td></tr>
   <tr><td>Trains and trams across Great Britain</td><td>Station search and stop counting</td></tr>
   <tr><td>The Underground</td><td>Station search; GPS usually drops out in tunnels, so the stop count carries on as an estimate and RouteWake sets a backup alarm by itself</td></tr>
-  <tr><td>Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland, Indian cities</td><td>Stop search and stop counting. <a href="countries.html">Country pages</a></td></tr>
+  <tr><td>Germany, the Netherlands, Ireland, Switzerland, Norway, Prague, Malaysia, Auckland, Indian cities, trains in Sri Lanka</td><td>Stop search and stop counting. <a href="countries.html">Country pages</a></td></tr>
   <tr><td>Anywhere else in the world</td><td>An alarm by distance: drop a pin or search for a place</td></tr>
 </table></div>
 
@@ -138,7 +154,12 @@
 <p>No account and no sign-up. Your location stays on your phone. Stop areas download as 55 km squares, which reveal nothing about where you are going, and live times send TfL only the stop IDs and the line. <a href="privacy.html">Full privacy policy</a></p>
 
 <h2>Questions</h2>
-<details open><summary>What is the best app to wake me before my bus stop in the UK?</summary><p>If you have an Android phone and travel by bus in England, or by train or tram anywhere in Great Britain, RouteWake is made for this: it is free, knows the real stops, counts them down ('3 stops to go') and can wake you one stop before yours, or at a distance from 100 m to 10 km. It isn't on iPhone yet; there, use a distance alarm such as OmniBuzz.</p></details>
+<details><summary>Is there an app that tells me how many stops are left on a UK bus?</summary><p>Yes. RouteWake (free, Android) works out which bus line you're on from the stops you pass, then shows how many stops are left to yours, for example '3 stops to go'. It can read each stop aloud and wake you one stop before yours. Bus stop counting covers England; trains and trams work across Great Britain.</p></details>
+<details><summary>Is there an alarm that wakes me before my stop on a London bus?</summary><p>Yes. RouteWake rings before your stop on any London bus, including night buses, counts the stops left, and shows a live arrival time for your stop from Transport for London once it knows your line.</p></details>
+<details><summary>Does it work without mobile signal?</summary><p>Yes. The alarm uses GPS, and the stop data for the areas you use is stored on your phone, so stop search and counting keep working without signal. GPS usually drops out underground, so add a backup time alarm on the Underground.</p></details>
+<details open><summary>What is the best app to wake me before my bus stop in the UK?</summary><p>If you have an Android phone and travel by bus in England, or by train or tram anywhere in Great Britain, RouteWake is made for this: it is free, knows the real stops, counts them down ('3 stops to go') and can wake you one stop before yours, or at a distance from 100 m to 10 km. It isn't on iPhone yet; there, use RouteWake's web version or a distance alarm from the App Store.</p></details>
+<details><summary>Does it work on the London Underground?</summary><p>Yes, as an estimate. GPS usually drops out in tunnels, so RouteWake carries on counting your stops from your last speed, marks the count as estimated and sets a backup alarm by itself. Start the alarm before you go underground, while there is still a GPS signal.</p></details>
+<details><summary>Is there an alarm for train stations too?</summary><p>Yes. Pick any railway, Tube or tram station in Great Britain and RouteWake can wake you one station before it, or up to 10 km away. <a href="train-station-alarm.html">How far ahead to set a train alarm</a></p></details>
 <details><summary>Is it free?</summary><p>Yes. RouteWake is free on Google Play, supported by a banner and an occasional full-screen ad, never while your alarm is ringing.</p></details>
 <details><summary>Is there an iPhone version?</summary><p>The iPhone app is in App Store review. Until it is out, you can use the <a href="app/">web version</a> on your iPhone: it rings before your stop while it is open with the screen on.</p></details>
 <details><summary>Where does the stop data come from?</summary><p>NaPTAN for stop locations, the Bus Open Data Service for the order of stops on bus routes in England, and OpenStreetMap for train, tram and other rail routes. It's refreshed regularly. Contains public sector information licensed under the Open Government Licence v3.0, and data © OpenStreetMap contributors (ODbL).</p></details>
@@ -149,8 +170,8 @@
 <div class="in">
   <div class="cta"><p>Sleep on the way. Wake up in time.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.lasanda.routewake">Get RouteWake free on Google Play</a></div>
   <div class="cols">
-    <div><h2>Use it for</h2><ul><li><a href="uk-bus-stop-alarm.html">UK bus stop alarm</a></li><li><a href="london-night-bus-alarm.html">London night bus alarm</a></li><li><a href="talking-bus-stop-alarm.html">Talking bus stop alarm</a></li><li><a href="cab-tuk-tuk-safety.html">Cab and tuk-tuk safety</a></li></ul></div>
-    <div><h2>Countries</h2><ul><li><a href="countries.html">All 10 countries</a></li><li><a href="de/" hreflang="de">Deutschland</a></li><li><a href="nl/" hreflang="nl">Nederland</a></li><li><a href="ie/">Ireland</a></li><li><a href="in/">India</a></li></ul></div>
+    <div><h2>Use it for</h2><ul><li><a href="uk-bus-stop-alarm.html">UK bus stop alarm</a></li><li><a href="train-station-alarm.html">Train station alarm</a></li><li><a href="london-night-bus-alarm.html">London night bus alarm</a></li><li><a href="talking-bus-stop-alarm.html">Talking bus stop alarm</a></li><li><a href="cab-tuk-tuk-safety.html">Cab and tuk-tuk safety</a></li></ul></div>
+    <div><h2>Countries</h2><ul><li><a href="countries.html">All 11 countries</a></li><li><a href="de/" hreflang="de">Deutschland</a></li><li><a href="nl/" hreflang="nl">Nederland</a></li><li><a href="ie/">Ireland</a></li><li><a href="in/">India</a></li><li><a href="lk/">Sri Lanka</a></li></ul></div>
     <div><h2>Learn more</h2><ul><li><a href="bus-stop-alarm-apps-compared.html">Stop alarm apps compared</a></li><li><a href="how-it-works-video.html">How it works video</a></li><li><a href="night-bus-video.html">Night bus video</a></li></ul></div>
     <div><h2>Privacy and help</h2><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="delete-data.html">Delete your data</a></li><li><a href="mailto:lasandamanupiya@gmail.com">Contact</a></li></ul></div>
   </div>
